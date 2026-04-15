@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jarenz Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="bg"></canvas>
+
+<nav>
+  <div class="logo">⚡ Jarenz</div>
+  <ul>
+    <li><a onclick="showSection('home')">Home</a></li>
+    <li><a onclick="showSection('about')">About</a></li>
+    <li><a onclick="showSection('skills')">Skills</a></li>
+    <li><a onclick="showSection('contact')">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="home" class="content active">
+  <img src="profile.jpg" class="profile">
+  <h1 class="glow">Gumalal, Jarenz A.</h1>
+  <p class="highlight">BSIT-1A</p>
+  <p class="tagline typing">Future IT Professional | Dream • Code • Build</p>
+</section>
+
+<section id="about" class="content">
+  <h2>About Me</h2>
+  <p>Hello! I'm Jarenz, a friendly and chill person who enjoys learning and improving every day.</p>
+  <p>I like playing Mobile Legends and watching One Piece. I also enjoy exploring technology.</p>
+</section>
+
+<section id="skills" class="content">
+  <h2>My Skills</h2>
+
+  <div class="skill-box">
+    <h3>💻 Programming</h3>
+    <p>I create basic programs using Java and understand loops, conditions, and logic.</p>
+  </div>
+
+  <div class="skill-box">
+    <h3>🛠 Computer Assembly</h3>
+    <p>I can assemble and disassemble PC parts properly and safely.</p>
+  </div>
+
+  <div class="skill-box">
+    <h3>🌐 LAN Cabling</h3>
+    <p>I can create LAN cables and setup simple network connections.</p>
+  </div>
+
+</section>
+
+<section id="contact" class="content">
+  <h2>Contact Me</h2>
+  <p>📧 Email: jarenzgumalal73@gmail.com</p>
+  <p>📱 Phone: 09392249047</p>
+  <p>📍 Address: 133 Santol, Balagtas, Bulacan</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
